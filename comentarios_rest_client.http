@@ -1,0 +1,31 @@
+### Crear un nuevo comentario
+POST http://localhost:8000/producto/
+Content-Type: application/json
+
+{
+  "id":1,
+  "nombre":"XBOX SERIES X",
+  "descripcion": "LA MAS GOD DEL MERCADO",
+  "precio": 5000,
+  "categoria": "Consola"
+}
+
+### Obtener todos los comentarios
+GET http://localhost:8000/producto/
+
+### Obtener comentario por ID
+GET http://localhost:8000/producto/1
+
+### Actualizar un comentario
+PUT http://localhost:8000/producto/1
+Content-Type: application/json
+
+{
+  "nombre":"xbox series x",
+  "descripcion": "LA MAS GOD",
+  "precio": 28905,
+  "categoria": "Consola"
+}
+
+### Eliminar un comentario (si existe esta funcionalidad)
+DELETE http://localhost:8000/producto/1

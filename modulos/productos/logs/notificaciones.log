@@ -1,0 +1,36 @@
+2025-08-04 14:07:37,435 - INFO - [Usuario] Se envió alerta al sistema por la creacion del producto: ['nombre'].
+2025-08-04 14:07:37,436 - INFO - [Admin] Atención: Producto registrado: ['nombre'], con el precio: 5.
+2025-08-04 14:14:00,996 - INFO - [Usuario] Se envió alerta al sistema por la creacion del producto: ['nombre'].
+2025-08-04 14:14:00,996 - INFO - [Admin] Atención: Producto registrado: ['nombre'], con el precio: 5000.
+2025-08-04 14:48:41,860 - INFO - [Usuario] Se envió alerta al sistema por la creacion del producto: ['nombre'].
+2025-08-04 14:48:41,861 - INFO - [Admin] Atención: Producto registrado: ['nombre'], con el precio: 20.
+2025-08-04 15:02:03,312 - INFO - [Usuario] Se envió alerta al sistema por la creacion del producto: ['nombre'].
+2025-08-04 15:02:03,313 - INFO - [Admin] Atención: Producto registrado: ['nombre'], con el precio: 123.
+2025-08-04 17:49:18,005 - INFO - [Usuario] Se envió alerta al sistema por la creacion del producto: XBOX SERIES X.
+2025-08-04 17:49:18,006 - INFO - [Admin] Atención: Producto registrado: XBOX SERIES X, con el precio: 5000.
+2025-08-04 18:00:11,402 - INFO - [Usuario] Se envió alerta al sistema por la creacion del producto: sdf.
+2025-08-04 18:00:11,403 - INFO - [Admin] Atención: Producto registrado: sdf, con el precio: 213.
+2025-08-04 18:08:18,921 - INFO - [Usuario] Se envió alerta al sistema por la creacion del producto: PUssey.
+2025-08-04 18:08:18,921 - INFO - [Admin] Atención: Producto registrado: PUssey, con el precio: 123454.
+2025-08-04 19:37:55,209 - INFO - [Usuario] Se envió alerta al sistema por la creacion del producto: XBOX SERIES X.
+2025-08-04 19:37:55,210 - INFO - [Admin] Atención: Producto registrado: XBOX SERIES X, con el precio: 5000.
+2025-08-04 19:40:40,944 - INFO - [Usuario] Se envió alerta al sistema por la creacion del producto: postobon.
+2025-08-04 19:40:40,945 - INFO - [Admin] Atención: Producto registrado: postobon, con el precio: 1000.
+2025-08-04 19:42:26,071 - INFO - [Usuario] Se envió alerta al sistema por la creacion del producto: AGUA.
+2025-08-04 19:42:26,071 - INFO - [Admin] Atención: Producto registrado: AGUA, con el precio: 122.
+2025-08-04 19:43:31,497 - INFO - [Usuario] Se envió alerta al sistema por la creacion del producto: Patata frita.
+2025-08-04 19:43:31,498 - INFO - [Admin] Atención: Producto registrado: Patata frita, con el precio: 345678.
+2025-08-05 19:08:50,332 - INFO - [Usuario] Se envió alerta al sistema por la creacion del producto: XBOX SERIES X.
+2025-08-05 19:08:50,332 - INFO - [Admin] Atención: Producto registrado: XBOX SERIES X, con el precio: 5000.
+2025-08-05 19:09:40,691 - INFO - [Usuario] Se envió alerta al sistema por la creacion del producto: XBOX SERIES X.
+2025-08-05 19:09:40,691 - INFO - [Admin] Atención: Producto registrado: XBOX SERIES X, con el precio: 5000.
+2025-08-05 19:13:47,272 - INFO - [Usuario] Se envió alerta al sistema por la creacion del producto: Audifonos.
+2025-08-05 19:13:47,272 - INFO - [Admin] Atención: Producto registrado: Audifonos, con el precio: 10.
+2025-08-05 19:52:37,440 - INFO - [Usuario] Se envió alerta al sistema por la creacion del producto: PS5.
+2025-08-05 19:52:37,441 - INFO - [Admin] Atención: Producto registrado: PS5, con el precio: 5000.
+2025-08-05 19:56:39,550 - INFO - [Usuario] Se envió alerta al sistema por la creacion del producto: Mouse escritorio.
+2025-08-05 19:56:39,550 - INFO - [Admin] Atención: Producto registrado: Mouse escritorio, con el precio: 50.
+2025-08-05 19:59:36,162 - INFO - [Usuario] Se envió alerta al sistema por la creacion del producto: Teclado.
+2025-08-05 19:59:36,162 - INFO - [Admin] Atención: Producto registrado: Teclado, con el precio: 100.
+2025-08-05 20:01:44,118 - INFO - [Usuario] Se envió alerta al sistema por la creacion del producto: Fresa.
+2025-08-05 20:01:44,118 - INFO - [Admin] Atención: Producto registrado: Fresa, con el precio: 5.

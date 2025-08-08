@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Productos</title>
+    <link rel="stylesheet" href="estilos.css" />
+</head>
+<body>
+    <div class="navbar">
+        <a href="#" onclick="mostrarSeccion('crear')">Crear Producto</a>
+        <a href="#" onclick="mostrarSeccion('lista')">Lista de Productos</a>
+        <a href="#" onclick="mostrarSeccion('acciones')">Acciones</a>
+    </div>
+
+    <div id="crear" class="seccion">
+        <h2>Crear Producto</h2>
+        <form id="formProducto">
+            <input type="text" id="nombre" placeholder="Nombre del producto" required />
+            <textarea id="descripcion" placeholder="Descripción del producto"></textarea>
+            <input type="number" id="precio" placeholder="Precio" required />
+            <input type="text" id="categoria" placeholder="Categoría" />
+            <button type="submit">Guardar</button>
+        </form>
+    </div>
+
+    <div id="lista" class="seccion">
+        <h2>Lista de Productos</h2>
+        <ul id="listaProductos"></ul>
+    </div>
+
+    <div id="acciones" class="seccion">
+        <h2>Buscar / Actualizar / Eliminar Producto</h2>
+        <input type="text" id="idBuscar" placeholder="ID del producto" />
+        <button onclick="buscarProducto()">Buscar</button>
+
+        <input type="text" id="nombreAccion" placeholder="Nombre del producto" />
+        <textarea id="descripcionAccion" placeholder="Descripción del producto"></textarea>
+        <input type="number" id="precioAccion" placeholder="Precio" />
+        <input type="text" id="categoriaAccion" placeholder="Categoría" />
+        <button onclick="actualizarProducto()">Actualizar</button>
+        <button onclick="eliminarProducto()">Eliminar</button>
+    </div>
+
+    <script src="config.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

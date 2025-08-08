@@ -1,0 +1,37 @@
+### Crear un nuevo comentario
+POST http://localhost:8000/solicitud/
+Content-Type: application/json
+
+{
+  "nombre":"solicitud de prueba",
+  "descripcion": "Esta es una solicitud de prueba",
+  "direccion": "Av. Siempre Viva 123",
+  "ubicacion": "Ciudad Springfield",
+  "longitud": -123.456,
+  "latitud": 45.678,
+  "estado": "pendiente",
+  "fecha_solicitud": "2023-10-01"
+}
+
+### Obtener todos los comentarios
+GET http://localhost:8000/solicitud/
+
+### Obtener comentario por ID
+GET http://localhost:8000/solicitud/1
+
+### Actualizar un comentario
+PUT http://localhost:8000/solicitud/2
+Content-Type: application/json
+
+{
+  "nombre":"solicitud de prueba2",
+  "descripcion": "Esta es una solicitud de prueba 2",
+  "direccion": "Av. Siempre Viva 123",
+  "ubicacion": "Ciudad Springfield",
+  "longitud": -123.456,
+  "latitud": 45.678,
+  "fecha_solicitud": "2023-10-01"
+}
+
+### Eliminar un comentario (si existe esta funcionalidad)
+DELETE http://localhost:8000/solicitud/2

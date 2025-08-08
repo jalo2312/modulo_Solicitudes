@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Solicitudes</title>
+    <link rel="stylesheet" href="/frontend/web/solicitudes/estilos.css" />
+</head>
+<body>
+    <div class="navbar">
+        <a href="#" onclick="mostrarSeccion('crear')">Crear Solicitud</a>
+        <a href="#" onclick="mostrarSeccion('lista')">Lista de Solicitudes</a>
+        <a href="#" onclick="mostrarSeccion('acciones')">Acciones</a>
+    </div>
+
+    <div id="crear" class="seccion">
+        <h2>Crear Producto</h2>
+        <form id="formSolicitud">
+            <input type="text" id="nombre" placeholder="Nombre de la solicitud" required />
+            <textarea id="descripcion" placeholder="Descripción de la solicitud"></textarea>
+            <input type="text" id="direccion" placeholder="Direccion" required />
+            <input type="text" id="ubicacion" placeholder="Ubicacion" />
+            <input type="number" id="longitud" placeholder="Longitud" />
+            <input type="number" id="latitud" placeholder="Latitud" />
+            <input type="date" id="fecha_solicitud" placeholder="Fecha de solicitud" min=""/>
+            <button type="submit">Guardar</button>
+        </form>
+    </div>
+
+    <div id="lista" class="seccion">
+        <h2>Lista de Productos</h2>
+        <ul id="listaSolicitudes"></ul>
+    </div>
+
+    <div id="acciones" class="seccion">
+        <h2>Buscar / Actualizar / Eliminar Producto</h2>
+        <input type="text" id="idBuscar" placeholder="ID del producto" />
+        <button onclick="buscarProducto()">Buscar</button>
+
+        <input type="text" id="nombreAccion" placeholder="Nombre de la solicitud" />
+        <textarea id="descripcionAccion" placeholder="Descripción de la solicitud"></textarea>
+        <input type="text" id="direccionAccion" placeholder="Direccion" />
+        <input type="text" id="ubicacionAccion" placeholder="Ubicacion" />
+        <input type="number" id="longitudAccion" placeholder="Longitud" />
+        <input type="number" id="latitudAccion" placeholder="Latitud" />
+        <input type="date" id="fecha_solicitudAccion" placeholder="Fecha de solicitud" min=""/>
+        <button onclick="actualizarProducto()">Actualizar</button>
+        <button onclick="eliminarProducto()">Eliminar</button>
+    </div>
+
+    <script src="config.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
