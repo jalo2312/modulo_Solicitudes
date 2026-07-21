@@ -3,14 +3,14 @@
   "_host": "localhost",
   "_port": 3306,
   "_user": "root",
-  "_password": "2312",
+  "_password": "PASS",
   "_database": "comentarios_db",
 
   "db_engine": "postgres",
   "host": "localhost",
   "port": 5432,
   "user": "postgres",
-  "password": "2312",
+  "password": "PASS",
   "database": "comentarios_db",
 
   "producto_service_url": "http://localhost:8000/solicitud",
